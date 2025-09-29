@@ -1,0 +1,18 @@
+Django
+django-environ
+django-cors-headers
+django-filter
+djangorestframework
+djangorestframework-simplejwt
+drf-spectacular
+psycopg2-binary
+python-dotenv
+gunicorn
+whitenoise
+boto3
+requests
+cryptography
+urllib3
+
+# FOR AWS 
+serverless-wsgi
